@@ -1,4 +1,5 @@
 Se deja a continuación el diagrama de contexto del proyecto.
+
 [Diagrama_de_contexto.pdf](uploads/bf137f4c575e9b2d965370792d9fe3e7/Diagrama_de_contexto.pdf)
 
 ## Actores:
