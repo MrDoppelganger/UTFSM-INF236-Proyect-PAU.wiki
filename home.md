@@ -1,7 +1,7 @@
 # Objetivos y Criterios de Éxito
 
 ## Objetivo General
-Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU(Plataforma de ayudantías unificadas), transformando el proceso actual en una mas intuitiva y fluida. El propósito fundamental es eliminar la incertidumbre de los usuario al establecer una visualización clara de las oportunidades disponibles y de los resultados de esas postulaciones.
+Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU(Plataforma de ayudantías unificadas), transformando el proceso actual en una más intuitiva y fluida. El propósito fundamental es eliminar la incertidumbre de los usuario al establecer una visualización clara de las oportunidades disponibles y de los resultados de esas postulaciones.
 
 ## Objetivos Específicos
 * **Mejorar la visibilidad de oportunidades:** Facilitar que los alumnos encuentren y comprendan las ofertas de ayudantías disponibles de manera intuitiva, sin perderse en el sistema.
