@@ -15,3 +15,4 @@ Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU
 
 # Elementos del proyecto
 * [Diagrama de contexto](Diagrama-de-contexto)
+* [Modelo de Dominio](Modelo-de-dominio)
