@@ -16,3 +16,4 @@ Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU
 # Elementos del proyecto
 * [Diagrama de contexto](Diagrama-de-contexto)
 * [Modelo de Dominio](Modelo-de-dominio)
+* [Actores del sistema](https://gitlab.inf.utfsm.cl/inf236-2026-1/inf236-sj-09/-/wikis/Diagrama-de-contexto#actores-del-sistema)
