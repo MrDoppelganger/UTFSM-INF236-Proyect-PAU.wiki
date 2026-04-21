@@ -9,7 +9,7 @@ Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU
 * **Clarificar el seguimiento:** Proporcionar herramientas que permitan al alumno conocer el estado real de su postulación de modo que sea fácil de encontrar y de seguir la situación en la que se encuentra, reduciendo la incertidumbre y la necesidad de consultas externas.
 
 ## Criterios de Éxito
-1. **Eficiencia de navegación**: Los estudiantes logran postular y/o ver el estado de sus postulaciones en un tiempo promedio menor al anterior sistema.
+1. **Eficiencia de navegación**: Los estudiantes logran postular y/o ver el estado de sus postulaciones navegando por la interfaz en un tiempo promedio menor al anterior sistema.
 2.  **Autonomía del postulante:** El 80% de los usuarios alumnos encuestados declaran comprender el estado de su postulación y los criterios aplicados sin necesidad de asistencia externa.
 3.  **Transparencia de criterios:** Se entrega un apartado de requisitos visible y claro en la misma instancia en donde se realiza la postulación. 
 
