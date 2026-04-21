@@ -10,7 +10,7 @@ Optimizar la experiencia de postulación de los estudiantes en la plataforma PAU
 
 ## Criterios de Éxito
 1. **Eficiencia de navegación**: Los estudiantes logran postular y/o ver el estado de sus postulaciones navegando por la interfaz en un tiempo promedio menor al anterior sistema.
-2.  **Autonomía del postulante:** El 80% de los usuarios alumnos encuestados declaran comprender el estado de su postulación y los criterios aplicados sin necesidad de asistencia externa.
+2.  **Autonomía del postulante:** El 80% de los usuarios alumnos encuestados declaran comprender el estado de su postulación (Etapa actual, asignatura postulada y si fue aceptada o rechazada) y los criterios aplicados (Requisitos para postular) sin necesidad de asistencia externa.
 3.  **Transparencia de criterios:** Se entrega un apartado de requisitos visible y claro en la misma instancia en donde se realiza la postulación. 
 
 # Elementos del proyecto
