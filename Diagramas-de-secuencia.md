@@ -12,6 +12,7 @@ A continuación se muestras los diagramas de secuencia de las distintas historia
 
 - HU003:
 
+![diagrama_de_secuencia_HU003](uploads/4552132260959e2824462d0070ea87e9/diagrama_de_secuencia_HU003.png)
 
 
 - HU004:
