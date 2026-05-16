@@ -1,4 +1,4 @@
-A continuación se muestras los diagramas de secuencia de las distintas historias de usuario.
+A continuación se muestran los diagramas de secuencia de las distintas historias de usuario:
 
 - HU001:
  
