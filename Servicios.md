@@ -15,3 +15,5 @@ Actualmente nuestro proyecto cuenta con un conjunto de servicios **RESTful** enf
 
 ### <u> **Como los utilizamos** </u>
 En nuestro prototipo, la integración de estos servicios ocurre en el frontend, específicamente en el componente principal de la página, que se encarga de gestionar la forma en que se muestra toda la información. Para esto se ha trabajado por ejemplos con la función nativa ***"fetch"*** de JavaScript, para obtener ciertos datos al cargar la página. Además de esto, también se tiene cierta información solicitada bajo demanda, donde el usuario debe interactuar para ejecutar el ***"fetch"*** al servicio correspondiente.
+
+>  Nota: Actualmente usamos un ***STUDENT_ID*** fijo a modo de prototipo
